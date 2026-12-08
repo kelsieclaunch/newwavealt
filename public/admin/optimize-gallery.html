@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Optimize Existing Gallery Images</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: 60px auto;
+            padding: 20px;
+            color: #242424;
+        }
+
+        button {
+            padding: 12px 20px;
+            background: #1B9E9E;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        #uploadStatus {
+            margin-top: 25px;
+            line-height: 1.6;
+            white-space: pre-line;
+        }
+
+        #errors {
+            color: #b00020;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Optimize Existing Gallery Images</h1>
+
+    <p>
+        This will generate thumbnail and lightbox versions
+        for existing gallery images that are missing them.
+    </p>
+
+    <p>
+        Original images will not be modified or deleted.
+    </p>
+
+    <button id="startMigration">
+        OPTIMIZE GALLERY IMAGES
+    </button>
+
+    <div id="uploadStatus"></div>
+
+    <ul id="errors"></ul>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+    <script src="optimize-gallery.js"></script>
+
+</body>
+</html>
